@@ -16,9 +16,9 @@ const projects = [
     story: [
       ['Problem', "Students often depend on class notes and miss material when they aren't able to attend."],
       ['Built', 'A documentation-style web app with an installable PWA experience.'],
-      ['Stack', 'MkDocs · Markdown · CSS · JavaScript · GitHub Pages'],
+      ['Stack', 'Zensical · Markdown · CSS · JavaScript · GitHub Pages'],
     ],
-    tags: ['PWA', 'MkDocs', 'GitHub Pages'],
+    tags: ['PWA', 'Zensical', 'GitHub Pages'],
     live: GHI + '/notes/', repo: GH + '/notes',
   },
   {
@@ -36,7 +36,7 @@ const projects = [
 
 const skills = [
   ['Languages', ['Python', 'JavaScript', 'HTML', 'CSS']],
-  ['Tools', ['Git', 'GitHub', 'Linux', 'Termux']],
+  ['Tools', ['Git', 'GitHub', 'Linux', 'Termux', 'Cloudflare']],
   ['Exploring', ['AI / ML', 'LLMs', 'Web Development', 'APIs']],
 ]
 
