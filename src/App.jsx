@@ -4,7 +4,7 @@ import Lenis from 'lenis'
 import Scene from './Scene'
 
 const GH = 'https://github.com/ssannssarr'
-const GHI = 'https;//ssannssarr.github.io'
+const GHI = 'https://ssannssarr.github.io'
 const ease = [0.16, 1, 0.3, 1]
 const nav = ['about', 'work', 'skills', 'currently', 'education', 'contact']
 let lenis
