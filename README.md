@@ -12,8 +12,9 @@ This website is based ON ViteReact Framework.
 
 - Add Startup loading for smooth opening.
 - Add lazy loading.
-- Make text More readable
-- Add Dynamic Island look to header tab
+- Make text More readable.
+- Add Dynamic Island look to header tab.
+- Add Small blur for easiness of reading.
 
 **And Many More!!**
 
